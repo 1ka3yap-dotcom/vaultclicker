@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "vaultclicker",
+  "version": "1.0.0",
+  "name": "Vault Clicker",
+  "description": "Inserts an ominous trial key when the vault you are looking at shows a heavy core.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.vaultclicker.VaultClicker"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
